@@ -13,7 +13,7 @@ use college_db;
 
 -- Basic filtering with AND/OR
 SELECT * FROM student 
-WHERE age >= 20 AND department_id = 1;
+WHERE age >= 21 AND department_id = 2;
 
 -- With LIKE find whose email ends with @gmail.com
 SELECT * FROM student 

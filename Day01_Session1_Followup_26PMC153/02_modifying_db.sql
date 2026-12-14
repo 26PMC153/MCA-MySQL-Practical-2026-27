@@ -15,12 +15,15 @@ USE college_db;
 UPDATE student
 SET department_id = 2
 WHERE student_name = 'Arun Kumar';
+
 -- Display Output
-SELECT * FROM student WHERE student_name='Arun Kuumar';
+SELECT * FROM student WHERE student_name='Arun Kumar';
+
 
 -- Update multiple records
 UPDATE course
-SET fee = fee * 1.10;
+SET course_fee = course_fee * 1.10
+WHERE course_id > 0;
 -- Display Output
 SELECT * FROM course;
 

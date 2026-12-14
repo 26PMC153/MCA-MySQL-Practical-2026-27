@@ -25,8 +25,10 @@ VALUES
 ('Amit Singh', 'amit@gmail.com', 18, '2026-06-20', 3),
 ('Meera Joseph', 'meera@gmail.com', 20, '2026-07-10', 1);
 
+
 -- insert new courses
-INSERT INTO course(course_name, course_code, course_duration, course_fee, course_status)
+INSERT INTO course
+(course_name, course_code, duration, course_fee, status)
 VALUES
 ('BSc Computer Science', 'CS101', 3, 45000.00, 'Active'),
 ('BCom', 'CM101', 3, 30000.00, 'Active'),
